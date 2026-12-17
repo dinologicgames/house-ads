@@ -1,0 +1,124 @@
+"""Check ads.json and show which ads every game will be allowed to show.
+
+Run before every push:  python tools/validate.py
+Exit code 0 = OK, 1 = errors (do not push).
+The selection rule here MUST match the one in the games (see docs/INTEGRATION.md, "Selection rule").
+"""
+import datetime
+import json
+import os
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+AUDIENCES = {"kids", "teen"}
+MAX_IMAGE_BYTES = 400_000
+
+errors, warnings = [], []
+
+
+def err(msg):
+    errors.append(msg)
+
+
+def check_image(ad_id, field, rel, want_size=None):
+    if not rel:
+        err(f"{ad_id}: '{field}' is empty")
+        return
+    path = os.path.join(ROOT, rel)
+    if not os.path.isfile(path):
+        err(f"{ad_id}: file not found: {rel}")
+        return
+    size = os.path.getsize(path)
+    if size > MAX_IMAGE_BYTES:
+        warnings.append(f"{ad_id}: {rel} is {size // 1024} KB (> {MAX_IMAGE_BYTES // 1024} KB, slow on mobile data)")
+    try:
+        from PIL import Image
+        w, h = Image.open(path).size
+        if want_size and (w, h) != want_size:
+            warnings.append(f"{ad_id}: {rel} is {w}x{h}, recommended {want_size[0]}x{want_size[1]}")
+    except ImportError:
+        pass
+
+
+def parse_date(ad_id, field, value):
+    if not value:
+        return None
+    try:
+        return datetime.date.fromisoformat(value)
+    except ValueError:
+        err(f"{ad_id}: '{field}' must be YYYY-MM-DD or empty, got '{value}'")
+        return None
+
+
+def allowed(ad, project_pkg, project, today):
+    """Selection rule (same as in the games)."""
+    if not ad.get("active", False):
+        return False
+    if ad["game"] == project_pkg:
+        return False
+    if project["audience"] not in ad.get("audiences", []):
+        return False
+    if ad.get("only_projects") and project_pkg not in ad["only_projects"]:
+        return False
+    if project_pkg in ad.get("exclude_projects", []):
+        return False
+    start, end = ad.get("_start"), ad.get("_end")
+    if start and today < start:
+        return False
+    if end and today > end:
+        return False
+    return ad.get("weight", 1) > 0
+
+
+def main():
+    with open(os.path.join(ROOT, "ads.json"), encoding="utf-8") as f:
+        data = json.load(f)
+
+    if data.get("format") != 1:
+        err("format must be 1")
+    projects = data.get("projects", {})
+    for pkg, p in projects.items():
+        if p.get("audience") not in AUDIENCES:
+            err(f"project {pkg}: audience must be one of {sorted(AUDIENCES)}")
+
+    ids = set()
+    for ad in data.get("ads", []):
+        ad_id = ad.get("id", "?")
+        if ad_id in ids:
+            err(f"duplicate id: {ad_id}")
+        ids.add(ad_id)
+        for k in ("game", "title", "audiences", "banner", "icon"):
+            if not ad.get(k):
+                err(f"{ad_id}: missing '{k}'")
+        bad = set(ad.get("audiences", [])) - AUDIENCES
+        if bad:
+            err(f"{ad_id}: unknown audiences {sorted(bad)}")
+        for k in ("only_projects", "exclude_projects"):
+            for pkg in ad.get(k, []):
+                if pkg not in projects:
+                    err(f"{ad_id}: {k} has unknown project {pkg}")
+        if not isinstance(ad.get("weight", 1), int) or ad.get("weight", 1) < 0:
+            err(f"{ad_id}: weight must be an integer >= 0")
+        ad["_start"] = parse_date(ad_id, "start", ad.get("start", ""))
+        ad["_end"] = parse_date(ad_id, "end", ad.get("end", ""))
+        check_image(ad_id, "banner", ad.get("banner"), (1024, 500))
+        check_image(ad_id, "icon", ad.get("icon"), (512, 512))
+
+    today = datetime.date.today()
+    print(f"Which ads each game can show today ({today}):")
+    for pkg, p in projects.items():
+        names = [a["id"] for a in data.get("ads", []) if allowed(a, pkg, p, today)]
+        short = pkg.replace("com.dino.logic.games.", "")
+        state = "" if p.get("house_ads", True) else "  (house ads OFF)"
+        print(f"  {short:17} [{p['audience']}] -> {', '.join(names) or 'NOTHING'}{state}")
+
+    for w in warnings:
+        print("WARNING:", w)
+    for e in errors:
+        print("ERROR:", e)
+    print("OK" if not errors else f"{len(errors)} error(s) - fix before pushing")
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
