@@ -1,9 +1,10 @@
 {
   "format": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-22",
 
   "settings": {
-    "close_after_sec": 5,
+    "interstitial_close_after_sec": 2,
+    "rewarded_close_after_sec": 5,
     "rewarded_failed_attempts_before_house_ad": 2,
     "interstitial_house_min_interval_sec": 180,
     "max_house_ads_per_session": 6,

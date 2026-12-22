@@ -19,9 +19,12 @@ Catalog URL (constant, overridable from Remote Config `house_ads_url`):
   - `hide_installed_games`: use PackageManager via AndroidJavaObject (`getPackageInfo`). This needs `<queries><package android:name="..."/></queries>` in AndroidManifest for every Dino package (all 5, plus future ones added there).
   - `projects[pkg].house_ads == false` disables house ads in this game.
 - **HouseAdView** (prefab, built through the project's usual UI pipeline)
-  - Full-screen overlay. The banner is centered and scaled to fit the landscape screen (and portrait for Hexoris), with the icon, title and text.
-  - Big **"Get it on Google Play"** button. A small **"AD"** label in a corner: it must be clearly an ad, not game content.
-  - The ✕ close button appears after `settings.close_after_sec`, at most 5 s in kids games, with a visible countdown.
+  - Full-screen and opaque: the game must not be visible. Background: the same banner blurred, 55 % brightness. The sharp banner on top, as large as fits (landscape, and portrait for Hexoris). Bottom strip: icon with rounded corners (20 %), title, text, Google Play badge.
+  - A small **"AD"** label in a corner: it must be clearly an ad, not game content.
+  - The ✕ close button (top right, below the Android status bar, outside the banner):
+    - **interstitial:** no timer and no text. After `settings.interstitial_close_after_sec` (default 2) the ✕ fades in; it is not tappable before that.
+    - **rewarded:** "Reward in N" counts down from `settings.rewarded_close_after_sec` (default 5), in English, not localized. Then it is replaced by the ✕.
+    - A missing or negative value means the default. Kids games clamp both to at most 5 s.
   - No fake close buttons, no tap-anywhere-to-install. Only the CTA button and the banner open the store; Families forbids designs that cause inadvertent clicks.
   - Pause the game and audio while it is shown (reuse PauseService.HoldForAd).
 - **Store opening**
@@ -69,6 +72,6 @@ Catalog URL (constant, overridable from Remote Config `house_ads_url`):
 
 ## 6. Rollout
 
-1. Pilot: Last Charge. The module goes into Template so the other games copy it 1:1.
-2. Then Tomb's Secrets and Block Bot (same Template), then Hexoris (older Template: adapt to its AdsManager; audience `teen`, portrait layout), and Stone Age Racing if wanted.
+1. Pilot: Last Charge. After the author approves it, the code moves into the shared package `module-ads` 2.0 (D:\Dino\modules\module-ads); do not copy it 1:1 into other games.
+2. Then Tomb's Secrets and Block Bot connect the package, then Hexaliens and Hexoris (audience `teen`, portrait layout), and Stone Age Racing if wanted.
 3. Each game: version bump, EditMode/PlayMode tests, Unity only detached and through `D:\Dino\tools\unity_lock.ps1`, and the build path sent to Dino. Dino uploads to Play.

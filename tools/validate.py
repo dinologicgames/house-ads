@@ -76,6 +76,13 @@ def main():
 
     if data.get("format") != 1:
         err("format must be 1")
+    settings = data.get("settings", {})
+    for k in ("interstitial_close_after_sec", "rewarded_close_after_sec"):
+        v = settings.get(k)
+        if not isinstance(v, int) or isinstance(v, bool) or v < 0:
+            err(f"settings.{k} must be an integer >= 0")
+        elif v > 5:
+            warnings.append(f"settings.{k} is {v}: kids games will still use 5 s")
     projects = data.get("projects", {})
     for pkg, p in projects.items():
         if p.get("audience") not in AUDIENCES:
