@@ -1,99 +1,93 @@
 {
   "format": 1,
-  "updated": "2026-12-22",
-
+  "updated": "2026-12-25",
   "settings": {
     "interstitial_close_after_sec": 2,
     "rewarded_close_after_sec": 5,
     "rewarded_failed_attempts_before_house_ad": 2,
     "interstitial_house_min_interval_sec": 180,
     "max_house_ads_per_session": 6,
-    "hide_installed_games": true
+    "hide_installed_games": false
   },
-
   "projects": {
-    "com.dino.logic.games.last.charge":      { "audience": "kids", "house_ads": true },
-    "com.dino.logic.games.tombs.secrets":    { "audience": "kids", "house_ads": true },
-    "com.dino.logic.games.block.bot":        { "audience": "kids", "house_ads": true },
-    "com.dino.logic.games.stone.age.racing": { "audience": "kids", "house_ads": true },
-    "com.dino.logic.games.hexoris":          { "audience": "teen", "house_ads": true }
+    "com.dino.logic.games.last.charge": {
+      "audience": "kids",
+      "house_ads": true
+    },
+    "com.dino.logic.games.tombs.secrets": {
+      "audience": "kids",
+      "house_ads": true
+    },
+    "com.dino.logic.games.block.bot": {
+      "audience": "kids",
+      "house_ads": true
+    },
+    "com.dino.logic.games.stone.age.racing": {
+      "audience": "kids",
+      "house_ads": true
+    },
+    "com.dino.logic.games.hexoris": {
+      "audience": "teen",
+      "house_ads": true,
+      "orientation": "portrait"
+    },
+    "com.dino.logic.games.hexaliens": {
+      "audience": "teen",
+      "house_ads": true,
+      "orientation": "portrait"
+    }
   },
-
   "ads": [
-    {
-      "id": "last_charge_v1",
-      "active": true,
-      "game": "com.dino.logic.games.last.charge",
-      "title": "Last Charge",
-      "text": "Escape the alien ship! A logic puzzle platformer.",
-      "audiences": ["kids", "teen"],
-      "only_projects": [],
-      "exclude_projects": [],
-      "weight": 1,
-      "start": "",
-      "end": "",
-      "banner": "creatives/last_charge/banner_v1.jpg",
-      "icon": "creatives/last_charge/icon_v1.png"
-    },
-    {
-      "id": "tombs_secrets_v1",
-      "active": true,
-      "game": "com.dino.logic.games.tombs.secrets",
-      "title": "Tomb's Secrets: Egypt",
-      "text": "Two explorers, one tomb. Solve the puzzles of ancient Egypt!",
-      "audiences": ["kids", "teen"],
-      "only_projects": [],
-      "exclude_projects": [],
-      "weight": 1,
-      "start": "",
-      "end": "",
-      "banner": "creatives/tombs_secrets/banner_v1.jpg",
-      "icon": "creatives/tombs_secrets/icon_v1.png"
-    },
-    {
-      "id": "block_bot_v1",
-      "active": true,
-      "game": "com.dino.logic.games.block.bot",
-      "title": "Block Bot",
-      "text": "Tap, blast and bounce a physics robot to the finish!",
-      "audiences": ["kids", "teen"],
-      "only_projects": [],
-      "exclude_projects": [],
-      "weight": 1,
-      "start": "",
-      "end": "",
-      "banner": "creatives/block_bot/banner_v1.jpg",
-      "icon": "creatives/block_bot/icon_v1.png"
-    },
     {
       "id": "hexoris_v1",
       "active": true,
       "game": "com.dino.logic.games.hexoris",
-      "title": "Hexoris: Hex Strategy Puzzle",
-      "text": "Turn-based hex strategy: capture cells, flip rivals, rule the board.",
-      "audiences": ["teen"],
+      "title": "Hexoris",
+      "text": "Capture cells, flip rivals, rule the board!",
+      "audiences": [
+        "teen"
+      ],
       "only_projects": [],
       "exclude_projects": [],
       "weight": 1,
       "start": "",
       "end": "",
-      "banner": "creatives/hexoris/banner_v1.jpg",
+      "banner_portrait": "creatives/hexoris/banner_portrait_v1.jpg",
       "icon": "creatives/hexoris/icon_v1.png"
     },
     {
-      "id": "stone_age_racing_v1",
-      "active": false,
-      "game": "com.dino.logic.games.stone.age.racing",
-      "title": "Stone Age Racing",
-      "text": "Stone Age kart battles! Race, upgrade and blast rivals off the track!",
-      "audiences": ["kids", "teen"],
+      "id": "hexoris_v2",
+      "active": true,
+      "game": "com.dino.logic.games.hexoris",
+      "title": "Hexoris",
+      "text": "Capture cells, flip rivals, rule the board!",
+      "audiences": [
+        "teen"
+      ],
       "only_projects": [],
       "exclude_projects": [],
       "weight": 1,
       "start": "",
       "end": "",
-      "banner": "creatives/stone_age_racing/banner_v1.jpg",
-      "icon": "creatives/stone_age_racing/icon_v1.png"
+      "banner_portrait": "creatives/hexoris/banner_portrait_v2.jpg",
+      "icon": "creatives/hexoris/icon_v1.png"
+    },
+    {
+      "id": "hexoris_v3",
+      "active": true,
+      "game": "com.dino.logic.games.hexoris",
+      "title": "Hexoris",
+      "text": "Capture cells, flip rivals, rule the board!",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexoris/banner_portrait_v3.jpg",
+      "icon": "creatives/hexoris/icon_v1.png"
     }
   ]
 }

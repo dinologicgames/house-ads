@@ -11,7 +11,9 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AUDIENCES = {"kids", "teen"}
+ORIENTATIONS = {"portrait", "landscape"}
 MAX_IMAGE_BYTES = 400_000
+PORTRAIT_SIZE = (1080, 1920)
 
 errors, warnings = [], []
 
@@ -20,7 +22,7 @@ def err(msg):
     errors.append(msg)
 
 
-def check_image(ad_id, field, rel, want_size=None):
+def check_image(ad_id, field, rel, want_size=None, exact=False):
     if not rel:
         err(f"{ad_id}: '{field}' is empty")
         return
@@ -35,7 +37,8 @@ def check_image(ad_id, field, rel, want_size=None):
         from PIL import Image
         w, h = Image.open(path).size
         if want_size and (w, h) != want_size:
-            warnings.append(f"{ad_id}: {rel} is {w}x{h}, recommended {want_size[0]}x{want_size[1]}")
+            msg = f"{ad_id}: {rel} is {w}x{h}, {'must be' if exact else 'recommended'} {want_size[0]}x{want_size[1]}"
+            (err if exact else warnings.append)(msg)
     except ImportError:
         pass
 
@@ -50,9 +53,19 @@ def parse_date(ad_id, field, value):
         return None
 
 
+def image_for(ad, orientation):
+    """Picture a game of this orientation shows (same as HouseAdsSelector.ImageFor): portrait game - banner_portrait or banner,
+    landscape game - banner only. None - the ad has no picture for this game."""
+    if orientation == "portrait" and ad.get("banner_portrait"):
+        return ad["banner_portrait"]
+    return ad.get("banner") or None
+
+
 def allowed(ad, project_pkg, project, today):
     """Selection rule (same as in the games)."""
     if not ad.get("active", False):
+        return False
+    if not image_for(ad, project.get("orientation", "landscape")):
         return False
     if ad["game"] == project_pkg:
         return False
@@ -87,6 +100,8 @@ def main():
     for pkg, p in projects.items():
         if p.get("audience") not in AUDIENCES:
             err(f"project {pkg}: audience must be one of {sorted(AUDIENCES)}")
+        if p.get("orientation", "landscape") not in ORIENTATIONS:
+            err(f"project {pkg}: orientation must be one of {sorted(ORIENTATIONS)}")
 
     ids = set()
     for ad in data.get("ads", []):
@@ -94,9 +109,11 @@ def main():
         if ad_id in ids:
             err(f"duplicate id: {ad_id}")
         ids.add(ad_id)
-        for k in ("game", "title", "audiences", "banner", "icon"):
+        for k in ("game", "title", "audiences", "icon"):
             if not ad.get(k):
                 err(f"{ad_id}: missing '{k}'")
+        if not ad.get("banner") and not ad.get("banner_portrait"):
+            err(f"{ad_id}: needs 'banner' (1024x500) and/or 'banner_portrait' (1080x1920)")
         bad = set(ad.get("audiences", [])) - AUDIENCES
         if bad:
             err(f"{ad_id}: unknown audiences {sorted(bad)}")
@@ -108,7 +125,10 @@ def main():
             err(f"{ad_id}: weight must be an integer >= 0")
         ad["_start"] = parse_date(ad_id, "start", ad.get("start", ""))
         ad["_end"] = parse_date(ad_id, "end", ad.get("end", ""))
-        check_image(ad_id, "banner", ad.get("banner"), (1024, 500))
+        if ad.get("banner"):
+            check_image(ad_id, "banner", ad.get("banner"), (1024, 500))
+        if "banner_portrait" in ad:
+            check_image(ad_id, "banner_portrait", ad.get("banner_portrait"), PORTRAIT_SIZE, exact=True)
         check_image(ad_id, "icon", ad.get("icon"), (512, 512))
 
     today = datetime.date.today()
@@ -117,7 +137,8 @@ def main():
         names = [a["id"] for a in data.get("ads", []) if allowed(a, pkg, p, today)]
         short = pkg.replace("com.dino.logic.games.", "")
         state = "" if p.get("house_ads", True) else "  (house ads OFF)"
-        print(f"  {short:17} [{p['audience']}] -> {', '.join(names) or 'NOTHING'}{state}")
+        orientation = p.get("orientation", "landscape")
+        print(f"  {short:17} [{p['audience']}, {orientation}] -> {', '.join(names) or 'NOTHING'}{state}")
 
     for w in warnings:
         print("WARNING:", w)
