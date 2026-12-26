@@ -91,6 +91,24 @@
       "banner_portrait": "creatives/hexoris/banner_portrait_v3.jpg",
       "playable": "creatives/hexoris/playable_v1.html",
       "icon": "creatives/hexoris/icon_v1.png"
+    },
+    {
+      "id": "hexoris_match_v1",
+      "active": true,
+      "game": "com.dino.logic.games.hexoris",
+      "title": "Hexoris",
+      "text": "Capture cells, flip rivals, rule the board!",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 3,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexoris/banner_portrait_v1.jpg",
+      "playable": "creatives/hexoris/playable_match_v1.html",
+      "icon": "creatives/hexoris/icon_v1.png"
     }
   ]
 }
