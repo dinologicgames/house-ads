@@ -7,6 +7,7 @@ The selection rule here MUST match the one in the games (see docs/INTEGRATION.md
 import datetime
 import json
 import os
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -14,6 +15,7 @@ AUDIENCES = {"kids", "teen"}
 ORIENTATIONS = {"portrait", "landscape"}
 MAX_IMAGE_BYTES = 400_000
 PORTRAIT_SIZE = (1080, 1920)
+MAX_PLAYABLE_BYTES = 1_000_000
 
 errors, warnings = [], []
 
@@ -41,6 +43,28 @@ def check_image(ad_id, field, rel, want_size=None, exact=False):
             (err if exact else warnings.append)(msg)
     except ImportError:
         pass
+
+
+def check_playable(ad_id, rel):
+    """One HTML page without outside files: the game opens it with the network closed."""
+    if not rel:
+        err(f"{ad_id}: 'playable' is empty, remove the field")
+        return
+    path = os.path.join(ROOT, rel)
+    if not os.path.isfile(path):
+        err(f"{ad_id}: file not found: {rel}")
+        return
+    size = os.path.getsize(path)
+    if not rel.endswith(".html"):
+        err(f"{ad_id}: {rel} must be .html")
+    if size > MAX_PLAYABLE_BYTES:
+        err(f"{ad_id}: {rel} is {size // 1024} KB, must be at most {MAX_PLAYABLE_BYTES // 1000} KB")
+    with open(path, encoding="utf-8") as f:
+        html = f.read()
+    outside = re.findall(r"""<(?:script|img|audio|video|source|iframe)\b[^>]*\bsrc\s*=\s*["']?(?!data:|blob:)[^"'\s>]+"""
+                         r"""|<link\b[^>]*\bhref\s*=\s*["']?(?!data:)[^"'\s>]+""", html, re.I)
+    for tag in outside:
+        err(f"{ad_id}: {rel} loads an outside file: {tag[:80]}")
 
 
 def parse_date(ad_id, field, value):
@@ -130,6 +154,10 @@ def main():
         if "banner_portrait" in ad:
             check_image(ad_id, "banner_portrait", ad.get("banner_portrait"), PORTRAIT_SIZE, exact=True)
         check_image(ad_id, "icon", ad.get("icon"), (512, 512))
+        if "playable" in ad:
+            check_playable(ad_id, ad.get("playable"))
+            if "teen" not in ad.get("audiences", []):
+                warnings.append(f"{ad_id}: 'playable' works only in teen games")
 
     today = datetime.date.today()
     print(f"Which ads each game can show today ({today}):")

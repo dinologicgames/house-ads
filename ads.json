@@ -53,6 +53,7 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexoris/banner_portrait_v1.jpg",
+      "playable": "creatives/hexoris/playable_v1.html",
       "icon": "creatives/hexoris/icon_v1.png"
     },
     {
@@ -70,6 +71,7 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexoris/banner_portrait_v2.jpg",
+      "playable": "creatives/hexoris/playable_v1.html",
       "icon": "creatives/hexoris/icon_v1.png"
     },
     {
@@ -87,6 +89,7 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexoris/banner_portrait_v3.jpg",
+      "playable": "creatives/hexoris/playable_v1.html",
       "icon": "creatives/hexoris/icon_v1.png"
     }
   ]
