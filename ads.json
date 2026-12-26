@@ -4,6 +4,7 @@
   "settings": {
     "interstitial_close_after_sec": 2,
     "rewarded_close_after_sec": 5,
+    "teen_rewarded_close_after_sec": 15,
     "rewarded_failed_attempts_before_house_ad": 2,
     "interstitial_house_min_interval_sec": 180,
     "max_house_ads_per_session": 6,
