@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "settings": {
     "interstitial_close_after_sec": 2,
     "rewarded_close_after_sec": 5,
@@ -33,6 +33,16 @@
       "orientation": "portrait"
     },
     "com.dino.logic.games.hexaliens": {
+      "audience": "teen",
+      "house_ads": true,
+      "orientation": "portrait"
+    },
+    "com.dino.logic.games.hexorama": {
+      "audience": "teen",
+      "house_ads": true,
+      "orientation": "portrait"
+    },
+    "com.dino.logic.games.hexonum": {
       "audience": "teen",
       "house_ads": true,
       "orientation": "portrait"
@@ -146,6 +156,108 @@
       "banner_portrait": "creatives/hexoris/banner_portrait_v1.jpg",
       "playable": "creatives/hexoris/playable_logo_v1.html",
       "icon": "creatives/hexoris/icon_v1.png"
+    },
+    {
+      "id": "hexaliens_v1",
+      "active": true,
+      "game": "com.dino.logic.games.hexaliens",
+      "title": "Hexaliens",
+      "text": "Can you solve every hex?",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexaliens/banner_portrait_v1.jpg",
+      "icon": "creatives/hexaliens/icon_v1.png"
+    },
+    {
+      "id": "hexaliens_v2",
+      "active": true,
+      "game": "com.dino.logic.games.hexaliens",
+      "title": "Hexaliens",
+      "text": "Can you solve every hex?",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexaliens/banner_portrait_v2.jpg",
+      "icon": "creatives/hexaliens/icon_v1.png"
+    },
+    {
+      "id": "hexaliens_v3",
+      "active": true,
+      "game": "com.dino.logic.games.hexaliens",
+      "title": "Hexaliens",
+      "text": "Solve puzzles. Rescue aliens.",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexaliens/banner_portrait_v3.jpg",
+      "icon": "creatives/hexaliens/icon_v1.png"
+    },
+    {
+      "id": "hexorama_v1",
+      "active": true,
+      "game": "com.dino.logic.games.hexorama",
+      "title": "Hexorama",
+      "text": "Solve hex puzzles, build a mosaic.",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexorama/banner_portrait_v1.jpg",
+      "icon": "creatives/hexorama/icon_v3.png"
+    },
+    {
+      "id": "hexorama_v2",
+      "active": true,
+      "game": "com.dino.logic.games.hexorama",
+      "title": "Hexorama",
+      "text": "Solve hex puzzles, build a mosaic.",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexorama/banner_portrait_v2.jpg",
+      "icon": "creatives/hexorama/icon_v3.png"
+    },
+    {
+      "id": "hexorama_v3",
+      "active": true,
+      "game": "com.dino.logic.games.hexorama",
+      "title": "Hexorama",
+      "text": "Solve hex puzzles, build a mosaic.",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexorama/banner_portrait_v3.jpg",
+      "icon": "creatives/hexorama/icon_v3.png"
     }
   ]
 }
