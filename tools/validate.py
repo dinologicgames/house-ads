@@ -58,6 +58,17 @@ def check_cross_promo(ad_id, rel):
             err(f"{ad_id}: {rel} must be a JPG")
 
 
+def check_logo(ad_id, rel):
+    """Logo of the splash before a portrait ad: PNG with a transparent background."""
+    check_image(ad_id, "logo", rel)
+    path = os.path.join(ROOT, rel or "")
+    if not rel or not os.path.isfile(path):
+        return
+    with open(path, "rb") as f:
+        if not rel.endswith(".png") or f.read(8) != b"\x89PNG\r\n\x1a\n":
+            err(f"{ad_id}: {rel} must be a PNG")
+
+
 def check_playable(ad_id, rel):
     """One HTML page without outside files: the game opens it with the network closed."""
     if not rel:
@@ -209,6 +220,11 @@ def main():
             check_image(ad_id, "banner_portrait", ad.get("banner_portrait"), PORTRAIT_SIZE, exact=True)
         if not window_only or ad.get("icon"):
             check_image(ad_id, "icon", ad.get("icon"), (512, 512))
+        if "logo" in ad:
+            check_logo(ad_id, ad.get("logo"))
+        for color in ad["logo_bg"].split(",") if "logo_bg" in ad else ():
+            if not re.fullmatch(r"#[0-9a-fA-F]{6}", color.strip()):
+                err(f"{ad_id}: 'logo_bg' must be #RRGGBB or several of them with commas")
         if "texts" in ad:
             check_texts(ad_id, ad["texts"])
         if "cross_promo" in ad:

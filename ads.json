@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-27",
   "settings": {
     "interstitial_close_after_sec": 2,
     "rewarded_close_after_sec": 5,
@@ -65,8 +65,9 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexoris/banner_portrait_v1.jpg",
-      "playable": "creatives/hexoris/playable_v1.html",
-      "icon": "creatives/hexoris/icon_v1.png"
+      "icon": "creatives/hexoris/icon_v1.png",
+      "logo": "creatives/hexoris/logo_v1.png",
+      "logo_bg": "#e6ecfd,#eef2fe,#dfe7fc"
     },
     {
       "id": "hexoris_v2",
@@ -83,8 +84,9 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexoris/banner_portrait_v2.jpg",
-      "playable": "creatives/hexoris/playable_v1.html",
-      "icon": "creatives/hexoris/icon_v1.png"
+      "icon": "creatives/hexoris/icon_v1.png",
+      "logo": "creatives/hexoris/logo_v1.png",
+      "logo_bg": "#e6ecfd,#eef2fe,#dfe7fc"
     },
     {
       "id": "hexoris_v3",
@@ -101,62 +103,9 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexoris/banner_portrait_v3.jpg",
-      "playable": "creatives/hexoris/playable_v1.html",
-      "icon": "creatives/hexoris/icon_v1.png"
-    },
-    {
-      "id": "hexoris_match_v1",
-      "active": false,
-      "game": "com.dino.logic.games.hexoris",
-      "title": "Hexoris",
-      "text": "Capture cells, flip rivals, rule the board!",
-      "audiences": [
-        "teen"
-      ],
-      "only_projects": [],
-      "exclude_projects": [],
-      "weight": 1,
-      "start": "",
-      "end": "",
-      "banner_portrait": "creatives/hexoris/banner_portrait_v1.jpg",
-      "playable": "creatives/hexoris/playable_match_v2.html",
-      "icon": "creatives/hexoris/icon_v1.png"
-    },
-    {
-      "id": "hexoris_wave_v1",
-      "active": false,
-      "game": "com.dino.logic.games.hexoris",
-      "title": "Hexoris",
-      "text": "Capture cells, flip rivals, rule the board!",
-      "audiences": [
-        "teen"
-      ],
-      "only_projects": [],
-      "exclude_projects": [],
-      "weight": 1,
-      "start": "",
-      "end": "",
-      "banner_portrait": "creatives/hexoris/banner_portrait_v1.jpg",
-      "playable": "creatives/hexoris/playable_wave_v1.html",
-      "icon": "creatives/hexoris/icon_v1.png"
-    },
-    {
-      "id": "hexoris_logo_v1",
-      "active": false,
-      "game": "com.dino.logic.games.hexoris",
-      "title": "Hexoris",
-      "text": "Capture cells, flip rivals, rule the board!",
-      "audiences": [
-        "teen"
-      ],
-      "only_projects": [],
-      "exclude_projects": [],
-      "weight": 1,
-      "start": "",
-      "end": "",
-      "banner_portrait": "creatives/hexoris/banner_portrait_v1.jpg",
-      "playable": "creatives/hexoris/playable_logo_v1.html",
-      "icon": "creatives/hexoris/icon_v1.png"
+      "icon": "creatives/hexoris/icon_v1.png",
+      "logo": "creatives/hexoris/logo_v1.png",
+      "logo_bg": "#e6ecfd,#eef2fe,#dfe7fc"
     },
     {
       "id": "hexaliens_v1",
@@ -173,7 +122,9 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexaliens/banner_portrait_v1.jpg",
-      "icon": "creatives/hexaliens/icon_v1.png"
+      "icon": "creatives/hexaliens/icon_v2.png",
+      "logo": "creatives/hexaliens/logo_v1.png",
+      "logo_bg": "#eaf1f8"
     },
     {
       "id": "hexaliens_v2",
@@ -190,7 +141,9 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexaliens/banner_portrait_v2.jpg",
-      "icon": "creatives/hexaliens/icon_v1.png"
+      "icon": "creatives/hexaliens/icon_v2.png",
+      "logo": "creatives/hexaliens/logo_v1.png",
+      "logo_bg": "#eaf1f8"
     },
     {
       "id": "hexaliens_v3",
@@ -207,7 +160,9 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexaliens/banner_portrait_v3.jpg",
-      "icon": "creatives/hexaliens/icon_v1.png"
+      "icon": "creatives/hexaliens/icon_v2.png",
+      "logo": "creatives/hexaliens/logo_v1.png",
+      "logo_bg": "#eaf1f8"
     },
     {
       "id": "hexorama_v1",
@@ -224,7 +179,9 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexorama/banner_portrait_v1.jpg",
-      "icon": "creatives/hexorama/icon_v3.png"
+      "icon": "creatives/hexorama/icon_v4.png",
+      "logo": "creatives/hexorama/logo_v1.png",
+      "logo_bg": "#cbbff0"
     },
     {
       "id": "hexorama_v2",
@@ -241,7 +198,9 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexorama/banner_portrait_v2.jpg",
-      "icon": "creatives/hexorama/icon_v3.png"
+      "icon": "creatives/hexorama/icon_v4.png",
+      "logo": "creatives/hexorama/logo_v1.png",
+      "logo_bg": "#cbbff0"
     },
     {
       "id": "hexorama_v3",
@@ -258,10 +217,12 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexorama/banner_portrait_v3.jpg",
-      "icon": "creatives/hexorama/icon_v3.png"
+      "icon": "creatives/hexorama/icon_v4.png",
+      "logo": "creatives/hexorama/logo_v1.png",
+      "logo_bg": "#cbbff0"
     },
     {
-      "id": "hexoris_wave_sound_html_v1",
+      "id": "hexoris_wave_sound_html_v3",
       "active": true,
       "game": "com.dino.logic.games.hexoris",
       "title": "Hexoris",
@@ -275,11 +236,13 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexoris/banner_portrait_v1.jpg",
-      "playable": "creatives/hexoris/hexoris_wave_sound_html_v1.html",
-      "icon": "creatives/hexoris/icon_v1.png"
+      "icon": "creatives/hexoris/icon_v1.png",
+      "logo": "creatives/hexoris/logo_v1.png",
+      "logo_bg": "#e6ecfd,#eef2fe,#dfe7fc",
+      "playable": "creatives/hexoris/hexoris_wave_sound_html_v3.html"
     },
     {
-      "id": "hexoris_match_sound_html_v1",
+      "id": "hexoris_match_sound_html_v3",
       "active": true,
       "game": "com.dino.logic.games.hexoris",
       "title": "Hexoris",
@@ -293,11 +256,13 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexoris/banner_portrait_v1.jpg",
-      "playable": "creatives/hexoris/hexoris_match_sound_html_v1.html",
-      "icon": "creatives/hexoris/icon_v1.png"
+      "icon": "creatives/hexoris/icon_v1.png",
+      "logo": "creatives/hexoris/logo_v1.png",
+      "logo_bg": "#e6ecfd,#eef2fe,#dfe7fc",
+      "playable": "creatives/hexoris/hexoris_match_sound_html_v3.html"
     },
     {
-      "id": "hexoris_logo_sound_html_v1",
+      "id": "hexoris_logo_sound_html_v3",
       "active": true,
       "game": "com.dino.logic.games.hexoris",
       "title": "Hexoris",
@@ -311,11 +276,13 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexoris/banner_portrait_v1.jpg",
-      "playable": "creatives/hexoris/hexoris_logo_sound_html_v1.html",
-      "icon": "creatives/hexoris/icon_v1.png"
+      "icon": "creatives/hexoris/icon_v1.png",
+      "logo": "creatives/hexoris/logo_v1.png",
+      "logo_bg": "#e6ecfd,#eef2fe,#dfe7fc",
+      "playable": "creatives/hexoris/hexoris_logo_sound_html_v3.html"
     },
     {
-      "id": "hexoris_daily_sound_html_v2",
+      "id": "hexoris_daily_sound_html_v4",
       "active": true,
       "game": "com.dino.logic.games.hexoris",
       "title": "Hexoris",
@@ -329,11 +296,13 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexoris/banner_portrait_v2.jpg",
-      "playable": "creatives/hexoris/hexoris_daily_sound_html_v2.html",
-      "icon": "creatives/hexoris/icon_v1.png"
+      "icon": "creatives/hexoris/icon_v1.png",
+      "logo": "creatives/hexoris/logo_v1.png",
+      "logo_bg": "#e6ecfd,#eef2fe,#dfe7fc",
+      "playable": "creatives/hexoris/hexoris_daily_sound_html_v4.html"
     },
     {
-      "id": "hexoris_break_sound_html_v1",
+      "id": "hexoris_break_sound_html_v3",
       "active": true,
       "game": "com.dino.logic.games.hexoris",
       "title": "Hexoris",
@@ -347,11 +316,13 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexoris/banner_portrait_v3.jpg",
-      "playable": "creatives/hexoris/hexoris_break_sound_html_v1.html",
-      "icon": "creatives/hexoris/icon_v1.png"
+      "icon": "creatives/hexoris/icon_v1.png",
+      "logo": "creatives/hexoris/logo_v1.png",
+      "logo_bg": "#e6ecfd,#eef2fe,#dfe7fc",
+      "playable": "creatives/hexoris/hexoris_break_sound_html_v3.html"
     },
     {
-      "id": "hexoris_slowmo_video_v1",
+      "id": "hexoris_slowmo_video_v2",
       "active": true,
       "game": "com.dino.logic.games.hexoris",
       "title": "Hexoris",
@@ -365,11 +336,13 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexoris/banner_portrait_v1.jpg",
-      "video": "creatives/hexoris/hexoris_slowmo_video_v1.mp4",
-      "icon": "creatives/hexoris/icon_v1.png"
+      "icon": "creatives/hexoris/icon_v1.png",
+      "logo": "creatives/hexoris/logo_v1.png",
+      "logo_bg": "#e6ecfd,#eef2fe,#dfe7fc",
+      "video": "creatives/hexoris/hexoris_slowmo_video_v2.mp4"
     },
     {
-      "id": "hexoris_play_sound_v1",
+      "id": "hexoris_play_sound_v2",
       "active": true,
       "game": "com.dino.logic.games.hexoris",
       "title": "Hexoris",
@@ -383,11 +356,13 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexoris/banner_portrait_v3.jpg",
-      "playable": "creatives/hexoris/hexoris_play_sound_v1.html",
-      "icon": "creatives/hexoris/icon_v1.png"
+      "icon": "creatives/hexoris/icon_v1.png",
+      "logo": "creatives/hexoris/logo_v1.png",
+      "logo_bg": "#e6ecfd,#eef2fe,#dfe7fc",
+      "playable": "creatives/hexoris/hexoris_play_sound_v2.html"
     },
     {
-      "id": "hexoris_play_break_v1",
+      "id": "hexoris_play_break_v2",
       "active": true,
       "game": "com.dino.logic.games.hexoris",
       "title": "Hexoris",
@@ -401,12 +376,14 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexoris/banner_portrait_v3.jpg",
-      "playable": "creatives/hexoris/hexoris_play_break_v1.html",
-      "icon": "creatives/hexoris/icon_v1.png"
+      "icon": "creatives/hexoris/icon_v1.png",
+      "logo": "creatives/hexoris/logo_v1.png",
+      "logo_bg": "#e6ecfd,#eef2fe,#dfe7fc",
+      "playable": "creatives/hexoris/hexoris_play_break_v2.html"
     },
     {
       "id": "hexonum_reveal_video_v1",
-      "active": true,
+      "active": false,
       "game": "com.dino.logic.games.hexonum",
       "title": "Hexonum",
       "text": "Drag numbers, clear the cells, reveal the fresco!",
@@ -420,11 +397,33 @@
       "end": "",
       "banner_portrait": "creatives/hexonum/banner_portrait_v1.jpg",
       "video": "creatives/hexonum/hexonum_reveal_video_v1.mp4",
-      "icon": "creatives/hexonum/icon_v2.png"
+      "icon": "creatives/hexonum/icon_v2.png",
+      "logo": "creatives/hexonum/logo_v1.png",
+      "logo_bg": "#dfb274"
+    },
+    {
+      "id": "hexonum_reveal_html_v2",
+      "active": true,
+      "game": "com.dino.logic.games.hexonum",
+      "title": "Hexonum",
+      "text": "Drag numbers, clear the cells, reveal the fresco!",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexonum/banner_portrait_v1.jpg",
+      "icon": "creatives/hexonum/icon_v2.png",
+      "logo": "creatives/hexonum/logo_v1.png",
+      "logo_bg": "#dfb274",
+      "playable": "creatives/hexonum/hexonum_reveal_html_v2.html"
     },
     {
       "id": "hexonum_collection_video_v1",
-      "active": true,
+      "active": false,
       "game": "com.dino.logic.games.hexonum",
       "title": "Hexonum",
       "text": "Drag numbers, clear the cells, reveal the fresco!",
@@ -438,10 +437,32 @@
       "end": "",
       "banner_portrait": "creatives/hexonum/banner_portrait_v3.jpg",
       "video": "creatives/hexonum/hexonum_collection_video_v1.mp4",
-      "icon": "creatives/hexonum/icon_v2.png"
+      "icon": "creatives/hexonum/icon_v2.png",
+      "logo": "creatives/hexonum/logo_v1.png",
+      "logo_bg": "#dfb274"
     },
     {
-      "id": "hexonum_play_v1",
+      "id": "hexonum_collection_html_v2",
+      "active": true,
+      "game": "com.dino.logic.games.hexonum",
+      "title": "Hexonum",
+      "text": "Drag numbers, clear the cells, reveal the fresco!",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexonum/banner_portrait_v3.jpg",
+      "icon": "creatives/hexonum/icon_v2.png",
+      "logo": "creatives/hexonum/logo_v1.png",
+      "logo_bg": "#dfb274",
+      "playable": "creatives/hexonum/hexonum_collection_html_v2.html"
+    },
+    {
+      "id": "hexonum_play_v2",
       "active": true,
       "game": "com.dino.logic.games.hexonum",
       "title": "Hexonum",
@@ -455,12 +476,14 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexonum/banner_portrait_v2.jpg",
-      "playable": "creatives/hexonum/hexonum_play_v1.html",
-      "icon": "creatives/hexonum/icon_v2.png"
+      "icon": "creatives/hexonum/icon_v2.png",
+      "logo": "creatives/hexonum/logo_v1.png",
+      "logo_bg": "#dfb274",
+      "playable": "creatives/hexonum/hexonum_play_v2.html"
     },
     {
       "id": "hexaliens_rescue_video_v1",
-      "active": true,
+      "active": false,
       "game": "com.dino.logic.games.hexaliens",
       "title": "Hexaliens",
       "text": "Can you solve every hex?",
@@ -474,28 +497,12 @@
       "end": "",
       "banner_portrait": "creatives/hexaliens/banner_portrait_v1.jpg",
       "video": "creatives/hexaliens/hexaliens_rescue_video_v1.mp4",
-      "icon": "creatives/hexaliens/icon_v1.png"
+      "icon": "creatives/hexaliens/icon_v2.png",
+      "logo": "creatives/hexaliens/logo_v1.png",
+      "logo_bg": "#eaf1f8"
     },
     {
-      "id": "hexaliens_daily_video_v1",
-      "active": true,
-      "game": "com.dino.logic.games.hexaliens",
-      "title": "Hexaliens",
-      "text": "Can you solve every hex?",
-      "audiences": [
-        "teen"
-      ],
-      "only_projects": [],
-      "exclude_projects": [],
-      "weight": 1,
-      "start": "",
-      "end": "",
-      "banner_portrait": "creatives/hexaliens/banner_portrait_v2.jpg",
-      "video": "creatives/hexaliens/hexaliens_daily_video_v1.mp4",
-      "icon": "creatives/hexaliens/icon_v1.png"
-    },
-    {
-      "id": "hexaliens_play_v1",
+      "id": "hexaliens_rescue_html_v1",
       "active": true,
       "game": "com.dino.logic.games.hexaliens",
       "title": "Hexaliens",
@@ -509,11 +516,33 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexaliens/banner_portrait_v1.jpg",
-      "playable": "creatives/hexaliens/hexaliens_play_v1.html",
-      "icon": "creatives/hexaliens/icon_v1.png"
+      "icon": "creatives/hexaliens/icon_v2.png",
+      "logo": "creatives/hexaliens/logo_v1.png",
+      "logo_bg": "#eaf1f8",
+      "playable": "creatives/hexaliens/hexaliens_rescue_html_v1.html"
     },
     {
-      "id": "hexaliens_play_daily_v1",
+      "id": "hexaliens_daily_video_v1",
+      "active": false,
+      "game": "com.dino.logic.games.hexaliens",
+      "title": "Hexaliens",
+      "text": "Can you solve every hex?",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexaliens/banner_portrait_v2.jpg",
+      "video": "creatives/hexaliens/hexaliens_daily_video_v1.mp4",
+      "icon": "creatives/hexaliens/icon_v2.png",
+      "logo": "creatives/hexaliens/logo_v1.png",
+      "logo_bg": "#eaf1f8"
+    },
+    {
+      "id": "hexaliens_daily_html_v1",
       "active": true,
       "game": "com.dino.logic.games.hexaliens",
       "title": "Hexaliens",
@@ -527,12 +556,54 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexaliens/banner_portrait_v2.jpg",
-      "playable": "creatives/hexaliens/hexaliens_play_daily_v1.html",
-      "icon": "creatives/hexaliens/icon_v1.png"
+      "icon": "creatives/hexaliens/icon_v2.png",
+      "logo": "creatives/hexaliens/logo_v1.png",
+      "logo_bg": "#eaf1f8",
+      "playable": "creatives/hexaliens/hexaliens_daily_html_v1.html"
+    },
+    {
+      "id": "hexaliens_play_v2",
+      "active": true,
+      "game": "com.dino.logic.games.hexaliens",
+      "title": "Hexaliens",
+      "text": "Can you solve every hex?",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexaliens/banner_portrait_v1.jpg",
+      "icon": "creatives/hexaliens/icon_v2.png",
+      "logo": "creatives/hexaliens/logo_v1.png",
+      "logo_bg": "#eaf1f8",
+      "playable": "creatives/hexaliens/hexaliens_play_v2.html"
+    },
+    {
+      "id": "hexaliens_play_daily_v2",
+      "active": true,
+      "game": "com.dino.logic.games.hexaliens",
+      "title": "Hexaliens",
+      "text": "Can you solve every hex?",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexaliens/banner_portrait_v2.jpg",
+      "icon": "creatives/hexaliens/icon_v2.png",
+      "logo": "creatives/hexaliens/logo_white_v1.png",
+      "logo_bg": "#b9683f",
+      "playable": "creatives/hexaliens/hexaliens_play_daily_v2.html"
     },
     {
       "id": "hexorama_mosaic_video_v1",
-      "active": true,
+      "active": false,
       "game": "com.dino.logic.games.hexorama",
       "title": "Hexorama",
       "text": "Solve hex puzzles, build a mosaic.",
@@ -546,11 +617,33 @@
       "end": "",
       "banner_portrait": "creatives/hexorama/banner_portrait_v1.jpg",
       "video": "creatives/hexorama/hexorama_mosaic_video_v1.mp4",
-      "icon": "creatives/hexorama/icon_v4.png"
+      "icon": "creatives/hexorama/icon_v4.png",
+      "logo": "creatives/hexorama/logo_v1.png",
+      "logo_bg": "#cbbff0"
+    },
+    {
+      "id": "hexorama_mosaic_html_v1",
+      "active": true,
+      "game": "com.dino.logic.games.hexorama",
+      "title": "Hexorama",
+      "text": "Solve hex puzzles, build a mosaic.",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexorama/banner_portrait_v1.jpg",
+      "icon": "creatives/hexorama/icon_v4.png",
+      "logo": "creatives/hexorama/logo_v1.png",
+      "logo_bg": "#cbbff0",
+      "playable": "creatives/hexorama/hexorama_mosaic_html_v1.html"
     },
     {
       "id": "hexorama_calendar_video_v1",
-      "active": true,
+      "active": false,
       "game": "com.dino.logic.games.hexorama",
       "title": "Hexorama",
       "text": "Solve hex puzzles, build a mosaic.",
@@ -564,10 +657,32 @@
       "end": "",
       "banner_portrait": "creatives/hexorama/banner_portrait_v2.jpg",
       "video": "creatives/hexorama/hexorama_calendar_video_v1.mp4",
-      "icon": "creatives/hexorama/icon_v4.png"
+      "icon": "creatives/hexorama/icon_v4.png",
+      "logo": "creatives/hexorama/logo_v1.png",
+      "logo_bg": "#cbbff0"
     },
     {
-      "id": "hexorama_play_v1",
+      "id": "hexorama_calendar_html_v1",
+      "active": true,
+      "game": "com.dino.logic.games.hexorama",
+      "title": "Hexorama",
+      "text": "Solve hex puzzles, build a mosaic.",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexorama/banner_portrait_v2.jpg",
+      "icon": "creatives/hexorama/icon_v4.png",
+      "logo": "creatives/hexorama/logo_v1.png",
+      "logo_bg": "#cbbff0",
+      "playable": "creatives/hexorama/hexorama_calendar_html_v1.html"
+    },
+    {
+      "id": "hexorama_play_v2",
       "active": true,
       "game": "com.dino.logic.games.hexorama",
       "title": "Hexorama",
@@ -581,8 +696,10 @@
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexorama/banner_portrait_v1.jpg",
-      "playable": "creatives/hexorama/hexorama_play_v1.html",
-      "icon": "creatives/hexorama/icon_v4.png"
+      "icon": "creatives/hexorama/icon_v4.png",
+      "logo": "creatives/hexorama/logo_v1.png",
+      "logo_bg": "#cbbff0",
+      "playable": "creatives/hexorama/hexorama_play_v2.html"
     },
     {
       "id": "hexoris_cross_promo_v1",
