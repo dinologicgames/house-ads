@@ -15,8 +15,9 @@ AUDIENCES = {"kids", "teen"}
 ORIENTATIONS = {"portrait", "landscape"}
 MAX_IMAGE_BYTES = 400_000
 PORTRAIT_SIZE = (1080, 1920)
-MAX_PLAYABLE_BYTES = 1_000_000
 CROSS_PROMO_SIZE = (1080, 860)
+MAX_PLAYABLE_BYTES = 2_000_000
+MAX_VIDEO_BYTES = 3_000_000  # HouseAdsService.MaxVideoBytes
 
 errors, warnings = [], []
 
@@ -77,6 +78,43 @@ def check_playable(ad_id, rel):
                          r"""|<link\b[^>]*\bhref\s*=\s*["']?(?!data:)[^"'\s>]+""", html, re.I)
     for tag in outside:
         err(f"{ad_id}: {rel} loads an outside file: {tag[:80]}")
+
+
+def check_texts(ad_id, texts):
+    """Optional translations of 'text' by language, for the "try another game" window: {"pl": "..."}."""
+    if not isinstance(texts, dict):
+        err(f"{ad_id}: 'texts' must be an object like {{\"pl\": \"...\"}}")
+        return
+    for lang, text in texts.items():
+        if not re.fullmatch("[a-z]{2}", lang):
+            err(f"{ad_id}: texts: '{lang}' must be a two-letter language code")
+        if not isinstance(text, str) or not text.strip():
+            err(f"{ad_id}: texts.{lang} is empty")
+
+
+def text_for(ad, language):
+    """Text in the game's language (same as HouseAdsSelector.TextFor)."""
+    code = re.split("[-_]", language or "")[0].strip().lower()
+    return (ad.get("texts") or {}).get(code, "").strip() and ad["texts"][code] or ad.get("text", "")
+
+
+def check_video(ad_id, rel):
+    """Vertical MP4 (H.264): the game shows it only when it is already on the phone."""
+    path = os.path.join(ROOT, rel or "")
+    if not rel or not os.path.isfile(path):
+        err(f"{ad_id}: 'video' file not found: {rel}")
+        return
+    size = os.path.getsize(path)
+    if not rel.endswith(".mp4"):
+        err(f"{ad_id}: {rel} must be .mp4")
+    if size > MAX_VIDEO_BYTES:
+        err(f"{ad_id}: {rel} is {size // 1024} KB, must be at most {MAX_VIDEO_BYTES // 1000} KB")
+    with open(path, "rb") as f:
+        data = f.read()
+    if b"avc1" not in data:
+        err(f"{ad_id}: {rel} is not H.264")
+    if b"mp4a" not in data:
+        warnings.append(f"{ad_id}: {rel} has no AAC sound")
 
 
 def parse_date(ad_id, field, value):
@@ -171,6 +209,8 @@ def main():
             check_image(ad_id, "banner_portrait", ad.get("banner_portrait"), PORTRAIT_SIZE, exact=True)
         if not window_only or ad.get("icon"):
             check_image(ad_id, "icon", ad.get("icon"), (512, 512))
+        if "texts" in ad:
+            check_texts(ad_id, ad["texts"])
         if "cross_promo" in ad:
             check_cross_promo(ad_id, ad.get("cross_promo"))
             if "teen" not in ad.get("audiences", []):
@@ -179,6 +219,12 @@ def main():
             check_playable(ad_id, ad.get("playable"))
             if "teen" not in ad.get("audiences", []):
                 warnings.append(f"{ad_id}: 'playable' works only in teen games")
+        if "video" in ad:
+            check_video(ad_id, ad.get("video"))
+            if "playable" in ad:
+                err(f"{ad_id}: use 'video' or 'playable', not both")
+            if "teen" not in ad.get("audiences", []):
+                warnings.append(f"{ad_id}: 'video' works only in teen games")
 
     today = datetime.date.today()
     print(f"Which ads each game can show today ({today}):")

@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "settings": {
     "interstitial_close_after_sec": 2,
     "rewarded_close_after_sec": 5,
@@ -8,7 +8,8 @@
     "rewarded_failed_attempts_before_house_ad": 2,
     "interstitial_house_min_interval_sec": 180,
     "max_house_ads_per_session": 6,
-    "hide_installed_games": false
+    "hide_installed_games": false,
+    "video_wifi_only": true
   },
   "projects": {
     "com.dino.logic.games.last.charge": {
@@ -51,7 +52,7 @@
   "ads": [
     {
       "id": "hexoris_v1",
-      "active": true,
+      "active": false,
       "game": "com.dino.logic.games.hexoris",
       "title": "Hexoris",
       "text": "Capture cells, flip rivals, rule the board!",
@@ -69,7 +70,7 @@
     },
     {
       "id": "hexoris_v2",
-      "active": true,
+      "active": false,
       "game": "com.dino.logic.games.hexoris",
       "title": "Hexoris",
       "text": "Capture cells, flip rivals, rule the board!",
@@ -87,7 +88,7 @@
     },
     {
       "id": "hexoris_v3",
-      "active": true,
+      "active": false,
       "game": "com.dino.logic.games.hexoris",
       "title": "Hexoris",
       "text": "Capture cells, flip rivals, rule the board!",
@@ -105,7 +106,7 @@
     },
     {
       "id": "hexoris_match_v1",
-      "active": true,
+      "active": false,
       "game": "com.dino.logic.games.hexoris",
       "title": "Hexoris",
       "text": "Capture cells, flip rivals, rule the board!",
@@ -123,7 +124,7 @@
     },
     {
       "id": "hexoris_wave_v1",
-      "active": true,
+      "active": false,
       "game": "com.dino.logic.games.hexoris",
       "title": "Hexoris",
       "text": "Capture cells, flip rivals, rule the board!",
@@ -141,7 +142,7 @@
     },
     {
       "id": "hexoris_logo_v1",
-      "active": true,
+      "active": false,
       "game": "com.dino.logic.games.hexoris",
       "title": "Hexoris",
       "text": "Capture cells, flip rivals, rule the board!",
@@ -159,7 +160,7 @@
     },
     {
       "id": "hexaliens_v1",
-      "active": true,
+      "active": false,
       "game": "com.dino.logic.games.hexaliens",
       "title": "Hexaliens",
       "text": "Can you solve every hex?",
@@ -176,7 +177,7 @@
     },
     {
       "id": "hexaliens_v2",
-      "active": true,
+      "active": false,
       "game": "com.dino.logic.games.hexaliens",
       "title": "Hexaliens",
       "text": "Can you solve every hex?",
@@ -193,7 +194,7 @@
     },
     {
       "id": "hexaliens_v3",
-      "active": true,
+      "active": false,
       "game": "com.dino.logic.games.hexaliens",
       "title": "Hexaliens",
       "text": "Solve puzzles. Rescue aliens.",
@@ -210,7 +211,7 @@
     },
     {
       "id": "hexorama_v1",
-      "active": true,
+      "active": false,
       "game": "com.dino.logic.games.hexorama",
       "title": "Hexorama",
       "text": "Solve hex puzzles, build a mosaic.",
@@ -227,7 +228,7 @@
     },
     {
       "id": "hexorama_v2",
-      "active": true,
+      "active": false,
       "game": "com.dino.logic.games.hexorama",
       "title": "Hexorama",
       "text": "Solve hex puzzles, build a mosaic.",
@@ -244,7 +245,7 @@
     },
     {
       "id": "hexorama_v3",
-      "active": true,
+      "active": false,
       "game": "com.dino.logic.games.hexorama",
       "title": "Hexorama",
       "text": "Solve hex puzzles, build a mosaic.",
@@ -258,6 +259,330 @@
       "end": "",
       "banner_portrait": "creatives/hexorama/banner_portrait_v3.jpg",
       "icon": "creatives/hexorama/icon_v3.png"
+    },
+    {
+      "id": "hexoris_wave_sound_html_v1",
+      "active": true,
+      "game": "com.dino.logic.games.hexoris",
+      "title": "Hexoris",
+      "text": "Capture cells, flip rivals, rule the board!",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexoris/banner_portrait_v1.jpg",
+      "playable": "creatives/hexoris/hexoris_wave_sound_html_v1.html",
+      "icon": "creatives/hexoris/icon_v1.png"
+    },
+    {
+      "id": "hexoris_match_sound_html_v1",
+      "active": true,
+      "game": "com.dino.logic.games.hexoris",
+      "title": "Hexoris",
+      "text": "Capture cells, flip rivals, rule the board!",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexoris/banner_portrait_v1.jpg",
+      "playable": "creatives/hexoris/hexoris_match_sound_html_v1.html",
+      "icon": "creatives/hexoris/icon_v1.png"
+    },
+    {
+      "id": "hexoris_logo_sound_html_v1",
+      "active": true,
+      "game": "com.dino.logic.games.hexoris",
+      "title": "Hexoris",
+      "text": "Capture cells, flip rivals, rule the board!",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexoris/banner_portrait_v1.jpg",
+      "playable": "creatives/hexoris/hexoris_logo_sound_html_v1.html",
+      "icon": "creatives/hexoris/icon_v1.png"
+    },
+    {
+      "id": "hexoris_daily_sound_html_v2",
+      "active": true,
+      "game": "com.dino.logic.games.hexoris",
+      "title": "Hexoris",
+      "text": "Capture cells, flip rivals, rule the board!",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexoris/banner_portrait_v2.jpg",
+      "playable": "creatives/hexoris/hexoris_daily_sound_html_v2.html",
+      "icon": "creatives/hexoris/icon_v1.png"
+    },
+    {
+      "id": "hexoris_break_sound_html_v1",
+      "active": true,
+      "game": "com.dino.logic.games.hexoris",
+      "title": "Hexoris",
+      "text": "Capture cells, flip rivals, rule the board!",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexoris/banner_portrait_v3.jpg",
+      "playable": "creatives/hexoris/hexoris_break_sound_html_v1.html",
+      "icon": "creatives/hexoris/icon_v1.png"
+    },
+    {
+      "id": "hexoris_slowmo_video_v1",
+      "active": true,
+      "game": "com.dino.logic.games.hexoris",
+      "title": "Hexoris",
+      "text": "Capture cells, flip rivals, rule the board!",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexoris/banner_portrait_v1.jpg",
+      "video": "creatives/hexoris/hexoris_slowmo_video_v1.mp4",
+      "icon": "creatives/hexoris/icon_v1.png"
+    },
+    {
+      "id": "hexoris_play_sound_v1",
+      "active": true,
+      "game": "com.dino.logic.games.hexoris",
+      "title": "Hexoris",
+      "text": "Capture cells, flip rivals, rule the board!",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 3,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexoris/banner_portrait_v3.jpg",
+      "playable": "creatives/hexoris/hexoris_play_sound_v1.html",
+      "icon": "creatives/hexoris/icon_v1.png"
+    },
+    {
+      "id": "hexoris_play_break_v1",
+      "active": true,
+      "game": "com.dino.logic.games.hexoris",
+      "title": "Hexoris",
+      "text": "Capture cells, flip rivals, rule the board!",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 3,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexoris/banner_portrait_v3.jpg",
+      "playable": "creatives/hexoris/hexoris_play_break_v1.html",
+      "icon": "creatives/hexoris/icon_v1.png"
+    },
+    {
+      "id": "hexonum_reveal_video_v1",
+      "active": true,
+      "game": "com.dino.logic.games.hexonum",
+      "title": "Hexonum",
+      "text": "Drag numbers, clear the cells, reveal the fresco!",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexonum/banner_portrait_v1.jpg",
+      "video": "creatives/hexonum/hexonum_reveal_video_v1.mp4",
+      "icon": "creatives/hexonum/icon_v2.png"
+    },
+    {
+      "id": "hexonum_collection_video_v1",
+      "active": true,
+      "game": "com.dino.logic.games.hexonum",
+      "title": "Hexonum",
+      "text": "Drag numbers, clear the cells, reveal the fresco!",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexonum/banner_portrait_v3.jpg",
+      "video": "creatives/hexonum/hexonum_collection_video_v1.mp4",
+      "icon": "creatives/hexonum/icon_v2.png"
+    },
+    {
+      "id": "hexonum_play_v1",
+      "active": true,
+      "game": "com.dino.logic.games.hexonum",
+      "title": "Hexonum",
+      "text": "Drag numbers, clear the cells, reveal the fresco!",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 2,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexonum/banner_portrait_v2.jpg",
+      "playable": "creatives/hexonum/hexonum_play_v1.html",
+      "icon": "creatives/hexonum/icon_v2.png"
+    },
+    {
+      "id": "hexaliens_rescue_video_v1",
+      "active": true,
+      "game": "com.dino.logic.games.hexaliens",
+      "title": "Hexaliens",
+      "text": "Can you solve every hex?",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexaliens/banner_portrait_v1.jpg",
+      "video": "creatives/hexaliens/hexaliens_rescue_video_v1.mp4",
+      "icon": "creatives/hexaliens/icon_v1.png"
+    },
+    {
+      "id": "hexaliens_daily_video_v1",
+      "active": true,
+      "game": "com.dino.logic.games.hexaliens",
+      "title": "Hexaliens",
+      "text": "Can you solve every hex?",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexaliens/banner_portrait_v2.jpg",
+      "video": "creatives/hexaliens/hexaliens_daily_video_v1.mp4",
+      "icon": "creatives/hexaliens/icon_v1.png"
+    },
+    {
+      "id": "hexaliens_play_v1",
+      "active": true,
+      "game": "com.dino.logic.games.hexaliens",
+      "title": "Hexaliens",
+      "text": "Can you solve every hex?",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexaliens/banner_portrait_v1.jpg",
+      "playable": "creatives/hexaliens/hexaliens_play_v1.html",
+      "icon": "creatives/hexaliens/icon_v1.png"
+    },
+    {
+      "id": "hexaliens_play_daily_v1",
+      "active": true,
+      "game": "com.dino.logic.games.hexaliens",
+      "title": "Hexaliens",
+      "text": "Can you solve every hex?",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexaliens/banner_portrait_v2.jpg",
+      "playable": "creatives/hexaliens/hexaliens_play_daily_v1.html",
+      "icon": "creatives/hexaliens/icon_v1.png"
+    },
+    {
+      "id": "hexorama_mosaic_video_v1",
+      "active": true,
+      "game": "com.dino.logic.games.hexorama",
+      "title": "Hexorama",
+      "text": "Solve hex puzzles, build a mosaic.",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexorama/banner_portrait_v1.jpg",
+      "video": "creatives/hexorama/hexorama_mosaic_video_v1.mp4",
+      "icon": "creatives/hexorama/icon_v4.png"
+    },
+    {
+      "id": "hexorama_calendar_video_v1",
+      "active": true,
+      "game": "com.dino.logic.games.hexorama",
+      "title": "Hexorama",
+      "text": "Solve hex puzzles, build a mosaic.",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 1,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexorama/banner_portrait_v2.jpg",
+      "video": "creatives/hexorama/hexorama_calendar_video_v1.mp4",
+      "icon": "creatives/hexorama/icon_v4.png"
+    },
+    {
+      "id": "hexorama_play_v1",
+      "active": true,
+      "game": "com.dino.logic.games.hexorama",
+      "title": "Hexorama",
+      "text": "Solve hex puzzles, build a mosaic.",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 2,
+      "start": "",
+      "end": "",
+      "banner_portrait": "creatives/hexorama/banner_portrait_v1.jpg",
+      "playable": "creatives/hexorama/hexorama_play_v1.html",
+      "icon": "creatives/hexorama/icon_v4.png"
     },
     {
       "id": "hexoris_cross_promo_v1",
