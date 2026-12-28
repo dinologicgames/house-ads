@@ -16,6 +16,7 @@ ORIENTATIONS = {"portrait", "landscape"}
 MAX_IMAGE_BYTES = 400_000
 PORTRAIT_SIZE = (1080, 1920)
 MAX_PLAYABLE_BYTES = 1_000_000
+CROSS_PROMO_SIZE = (1080, 860)
 
 errors, warnings = [], []
 
@@ -43,6 +44,17 @@ def check_image(ad_id, field, rel, want_size=None, exact=False):
             (err if exact else warnings.append)(msg)
     except ImportError:
         pass
+
+
+def check_cross_promo(ad_id, rel):
+    """Art of the cross-promo window: JPG 1080x860; without it the window cuts a strip out of 'banner_portrait'."""
+    check_image(ad_id, "cross_promo", rel, CROSS_PROMO_SIZE, exact=True)
+    path = os.path.join(ROOT, rel or "")
+    if not rel or not os.path.isfile(path):
+        return
+    with open(path, "rb") as f:
+        if not rel.endswith(".jpg") or f.read(3) != b"\xff\xd8\xff":
+            err(f"{ad_id}: {rel} must be a JPG")
 
 
 def check_playable(ad_id, rel):
@@ -154,6 +166,10 @@ def main():
         if "banner_portrait" in ad:
             check_image(ad_id, "banner_portrait", ad.get("banner_portrait"), PORTRAIT_SIZE, exact=True)
         check_image(ad_id, "icon", ad.get("icon"), (512, 512))
+        if "cross_promo" in ad:
+            check_cross_promo(ad_id, ad.get("cross_promo"))
+            if "teen" not in ad.get("audiences", []):
+                warnings.append(f"{ad_id}: 'cross_promo' works only in teen games")
         if "playable" in ad:
             check_playable(ad_id, ad.get("playable"))
             if "teen" not in ad.get("audiences", []):
