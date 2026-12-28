@@ -145,10 +145,14 @@ def main():
         if ad_id in ids:
             err(f"duplicate id: {ad_id}")
         ids.add(ad_id)
-        for k in ("game", "title", "audiences", "icon"):
+        window_only = bool(ad.get("cross_promo")) and not ad.get("banner") and not ad.get("banner_portrait")
+        for k in ("game", "title", "audiences") + (() if window_only else ("icon",)):
             if not ad.get(k):
                 err(f"{ad_id}: missing '{k}'")
-        if not ad.get("banner") and not ad.get("banner_portrait"):
+        if window_only:
+            if not ad.get("text"):
+                err(f"{ad_id}: missing 'text'")
+        elif not ad.get("banner") and not ad.get("banner_portrait"):
             err(f"{ad_id}: needs 'banner' (1024x500) and/or 'banner_portrait' (1080x1920)")
         bad = set(ad.get("audiences", [])) - AUDIENCES
         if bad:
@@ -165,7 +169,8 @@ def main():
             check_image(ad_id, "banner", ad.get("banner"), (1024, 500))
         if "banner_portrait" in ad:
             check_image(ad_id, "banner_portrait", ad.get("banner_portrait"), PORTRAIT_SIZE, exact=True)
-        check_image(ad_id, "icon", ad.get("icon"), (512, 512))
+        if not window_only or ad.get("icon"):
+            check_image(ad_id, "icon", ad.get("icon"), (512, 512))
         if "cross_promo" in ad:
             check_cross_promo(ad_id, ad.get("cross_promo"))
             if "teen" not in ad.get("audiences", []):
