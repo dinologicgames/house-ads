@@ -210,6 +210,9 @@ def main():
             for pkg in ad.get(k, []):
                 if pkg not in projects:
                     err(f"{ad_id}: {k} has unknown project {pkg}")
+        bad = set(ad.get("placements", [])) - {"interstitial", "rewarded", "banner"}
+        if bad:
+            err(f"{ad_id}: unknown placements {sorted(bad)}")
         if not isinstance(ad.get("weight", 1), int) or ad.get("weight", 1) < 0:
             err(f"{ad_id}: weight must be an integer >= 0")
         ad["_start"] = parse_date(ad_id, "start", ad.get("start", ""))

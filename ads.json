@@ -140,7 +140,7 @@
       "weight": 1,
       "start": "",
       "end": "",
-      "banner_portrait": "creatives/hexaliens/banner_portrait_v2.jpg",
+      "banner_portrait": "creatives/hexaliens/banner_portrait_v4.jpg",
       "icon": "creatives/hexaliens/icon_v2.png",
       "logo": "creatives/hexaliens/logo_v1.png",
       "logo_bg": "#eaf1f8"
@@ -239,7 +239,10 @@
       "icon": "creatives/hexoris/icon_v1.png",
       "logo": "creatives/hexoris/logo_v1.png",
       "logo_bg": "#e6ecfd,#eef2fe,#dfe7fc",
-      "playable": "creatives/hexoris/hexoris_wave_sound_html_v3.html"
+      "playable": "creatives/hexoris/hexoris_wave_sound_html_v3.html",
+      "placements": [
+        "interstitial"
+      ]
     },
     {
       "id": "hexoris_match_sound_html_v3",
@@ -259,7 +262,10 @@
       "icon": "creatives/hexoris/icon_v1.png",
       "logo": "creatives/hexoris/logo_v1.png",
       "logo_bg": "#e6ecfd,#eef2fe,#dfe7fc",
-      "playable": "creatives/hexoris/hexoris_match_sound_html_v3.html"
+      "playable": "creatives/hexoris/hexoris_match_sound_html_v3.html",
+      "placements": [
+        "interstitial"
+      ]
     },
     {
       "id": "hexoris_logo_sound_html_v3",
@@ -279,7 +285,10 @@
       "icon": "creatives/hexoris/icon_v1.png",
       "logo": "creatives/hexoris/logo_v1.png",
       "logo_bg": "#e6ecfd,#eef2fe,#dfe7fc",
-      "playable": "creatives/hexoris/hexoris_logo_sound_html_v3.html"
+      "playable": "creatives/hexoris/hexoris_logo_sound_html_v3.html",
+      "placements": [
+        "interstitial"
+      ]
     },
     {
       "id": "hexoris_daily_sound_html_v4",
@@ -299,7 +308,10 @@
       "icon": "creatives/hexoris/icon_v1.png",
       "logo": "creatives/hexoris/logo_v1.png",
       "logo_bg": "#e6ecfd,#eef2fe,#dfe7fc",
-      "playable": "creatives/hexoris/hexoris_daily_sound_html_v4.html"
+      "playable": "creatives/hexoris/hexoris_daily_sound_html_v4.html",
+      "placements": [
+        "interstitial"
+      ]
     },
     {
       "id": "hexoris_break_sound_html_v3",
@@ -319,7 +331,10 @@
       "icon": "creatives/hexoris/icon_v1.png",
       "logo": "creatives/hexoris/logo_v1.png",
       "logo_bg": "#e6ecfd,#eef2fe,#dfe7fc",
-      "playable": "creatives/hexoris/hexoris_break_sound_html_v3.html"
+      "playable": "creatives/hexoris/hexoris_break_sound_html_v3.html",
+      "placements": [
+        "interstitial"
+      ]
     },
     {
       "id": "hexoris_slowmo_video_v2",
@@ -339,7 +354,10 @@
       "icon": "creatives/hexoris/icon_v1.png",
       "logo": "creatives/hexoris/logo_v1.png",
       "logo_bg": "#e6ecfd,#eef2fe,#dfe7fc",
-      "video": "creatives/hexoris/hexoris_slowmo_video_v2.mp4"
+      "video": "creatives/hexoris/hexoris_slowmo_video_v2.mp4",
+      "placements": [
+        "interstitial"
+      ]
     },
     {
       "id": "hexoris_play_sound_v2",
@@ -359,7 +377,10 @@
       "icon": "creatives/hexoris/icon_v1.png",
       "logo": "creatives/hexoris/logo_v1.png",
       "logo_bg": "#e6ecfd,#eef2fe,#dfe7fc",
-      "playable": "creatives/hexoris/hexoris_play_sound_v2.html"
+      "playable": "creatives/hexoris/hexoris_play_sound_v2.html",
+      "placements": [
+        "rewarded"
+      ]
     },
     {
       "id": "hexoris_play_break_v2",
@@ -379,7 +400,10 @@
       "icon": "creatives/hexoris/icon_v1.png",
       "logo": "creatives/hexoris/logo_v1.png",
       "logo_bg": "#e6ecfd,#eef2fe,#dfe7fc",
-      "playable": "creatives/hexoris/hexoris_play_break_v2.html"
+      "playable": "creatives/hexoris/hexoris_play_break_v2.html",
+      "placements": [
+        "rewarded"
+      ]
     },
     {
       "id": "hexonum_reveal_video_v1",
@@ -412,14 +436,17 @@
       ],
       "only_projects": [],
       "exclude_projects": [],
-      "weight": 1,
+      "weight": 2,
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexonum/banner_portrait_v1.jpg",
       "icon": "creatives/hexonum/icon_v2.png",
       "logo": "creatives/hexonum/logo_v1.png",
       "logo_bg": "#dfb274",
-      "playable": "creatives/hexonum/hexonum_reveal_html_v2.html"
+      "playable": "creatives/hexonum/hexonum_reveal_html_v2.html",
+      "placements": [
+        "interstitial"
+      ]
     },
     {
       "id": "hexonum_collection_video_v1",
@@ -452,17 +479,20 @@
       ],
       "only_projects": [],
       "exclude_projects": [],
-      "weight": 1,
+      "weight": 2,
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexonum/banner_portrait_v3.jpg",
       "icon": "creatives/hexonum/icon_v2.png",
       "logo": "creatives/hexonum/logo_v1.png",
       "logo_bg": "#dfb274",
-      "playable": "creatives/hexonum/hexonum_collection_html_v2.html"
+      "playable": "creatives/hexonum/hexonum_collection_html_v2.html",
+      "placements": [
+        "interstitial"
+      ]
     },
     {
-      "id": "hexonum_play_v2",
+      "id": "hexonum_jaguar_video_v1",
       "active": true,
       "game": "com.dino.logic.games.hexonum",
       "title": "Hexonum",
@@ -475,11 +505,37 @@
       "weight": 2,
       "start": "",
       "end": "",
+      "banner_portrait": "creatives/hexonum/banner_portrait_v1.jpg",
+      "video": "creatives/hexonum/hexonum_jaguar_video_v1.mp4",
+      "icon": "creatives/hexonum/icon_v2.png",
+      "logo": "creatives/hexonum/logo_v1.png",
+      "logo_bg": "#dfb274",
+      "placements": [
+        "interstitial"
+      ]
+    },
+    {
+      "id": "hexonum_play_v2",
+      "active": true,
+      "game": "com.dino.logic.games.hexonum",
+      "title": "Hexonum",
+      "text": "Drag numbers, clear the cells, reveal the fresco!",
+      "audiences": [
+        "teen"
+      ],
+      "only_projects": [],
+      "exclude_projects": [],
+      "weight": 6,
+      "start": "",
+      "end": "",
       "banner_portrait": "creatives/hexonum/banner_portrait_v2.jpg",
       "icon": "creatives/hexonum/icon_v2.png",
       "logo": "creatives/hexonum/logo_v1.png",
       "logo_bg": "#dfb274",
-      "playable": "creatives/hexonum/hexonum_play_v2.html"
+      "playable": "creatives/hexonum/hexonum_play_v2.html",
+      "placements": [
+        "rewarded"
+      ]
     },
     {
       "id": "hexaliens_rescue_video_v1",
@@ -512,14 +568,17 @@
       ],
       "only_projects": [],
       "exclude_projects": [],
-      "weight": 1,
+      "weight": 3,
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexaliens/banner_portrait_v1.jpg",
       "icon": "creatives/hexaliens/icon_v2.png",
       "logo": "creatives/hexaliens/logo_v1.png",
       "logo_bg": "#eaf1f8",
-      "playable": "creatives/hexaliens/hexaliens_rescue_html_v1.html"
+      "playable": "creatives/hexaliens/hexaliens_rescue_html_v1.html",
+      "placements": [
+        "interstitial"
+      ]
     },
     {
       "id": "hexaliens_daily_video_v1",
@@ -535,7 +594,7 @@
       "weight": 1,
       "start": "",
       "end": "",
-      "banner_portrait": "creatives/hexaliens/banner_portrait_v2.jpg",
+      "banner_portrait": "creatives/hexaliens/banner_portrait_v4.jpg",
       "video": "creatives/hexaliens/hexaliens_daily_video_v1.mp4",
       "icon": "creatives/hexaliens/icon_v2.png",
       "logo": "creatives/hexaliens/logo_v1.png",
@@ -552,14 +611,17 @@
       ],
       "only_projects": [],
       "exclude_projects": [],
-      "weight": 1,
+      "weight": 3,
       "start": "",
       "end": "",
-      "banner_portrait": "creatives/hexaliens/banner_portrait_v2.jpg",
+      "banner_portrait": "creatives/hexaliens/banner_portrait_v4.jpg",
       "icon": "creatives/hexaliens/icon_v2.png",
       "logo": "creatives/hexaliens/logo_v1.png",
       "logo_bg": "#eaf1f8",
-      "playable": "creatives/hexaliens/hexaliens_daily_html_v1.html"
+      "playable": "creatives/hexaliens/hexaliens_daily_html_v1.html",
+      "placements": [
+        "interstitial"
+      ]
     },
     {
       "id": "hexaliens_play_v2",
@@ -572,14 +634,17 @@
       ],
       "only_projects": [],
       "exclude_projects": [],
-      "weight": 1,
+      "weight": 3,
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexaliens/banner_portrait_v1.jpg",
       "icon": "creatives/hexaliens/icon_v2.png",
       "logo": "creatives/hexaliens/logo_v1.png",
       "logo_bg": "#eaf1f8",
-      "playable": "creatives/hexaliens/hexaliens_play_v2.html"
+      "playable": "creatives/hexaliens/hexaliens_play_v2.html",
+      "placements": [
+        "rewarded"
+      ]
     },
     {
       "id": "hexaliens_play_daily_v2",
@@ -592,14 +657,17 @@
       ],
       "only_projects": [],
       "exclude_projects": [],
-      "weight": 1,
+      "weight": 3,
       "start": "",
       "end": "",
-      "banner_portrait": "creatives/hexaliens/banner_portrait_v2.jpg",
+      "banner_portrait": "creatives/hexaliens/banner_portrait_v4.jpg",
       "icon": "creatives/hexaliens/icon_v2.png",
       "logo": "creatives/hexaliens/logo_white_v1.png",
       "logo_bg": "#b9683f",
-      "playable": "creatives/hexaliens/hexaliens_play_daily_v2.html"
+      "playable": "creatives/hexaliens/hexaliens_play_daily_v2.html",
+      "placements": [
+        "rewarded"
+      ]
     },
     {
       "id": "hexorama_mosaic_video_v1",
@@ -632,14 +700,17 @@
       ],
       "only_projects": [],
       "exclude_projects": [],
-      "weight": 1,
+      "weight": 3,
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexorama/banner_portrait_v1.jpg",
       "icon": "creatives/hexorama/icon_v4.png",
       "logo": "creatives/hexorama/logo_v1.png",
       "logo_bg": "#cbbff0",
-      "playable": "creatives/hexorama/hexorama_mosaic_html_v1.html"
+      "playable": "creatives/hexorama/hexorama_mosaic_html_v1.html",
+      "placements": [
+        "interstitial"
+      ]
     },
     {
       "id": "hexorama_calendar_video_v1",
@@ -672,14 +743,17 @@
       ],
       "only_projects": [],
       "exclude_projects": [],
-      "weight": 1,
+      "weight": 3,
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexorama/banner_portrait_v2.jpg",
       "icon": "creatives/hexorama/icon_v4.png",
       "logo": "creatives/hexorama/logo_v1.png",
       "logo_bg": "#cbbff0",
-      "playable": "creatives/hexorama/hexorama_calendar_html_v1.html"
+      "playable": "creatives/hexorama/hexorama_calendar_html_v1.html",
+      "placements": [
+        "interstitial"
+      ]
     },
     {
       "id": "hexorama_play_v2",
@@ -692,14 +766,17 @@
       ],
       "only_projects": [],
       "exclude_projects": [],
-      "weight": 2,
+      "weight": 6,
       "start": "",
       "end": "",
       "banner_portrait": "creatives/hexorama/banner_portrait_v1.jpg",
       "icon": "creatives/hexorama/icon_v4.png",
       "logo": "creatives/hexorama/logo_v1.png",
       "logo_bg": "#cbbff0",
-      "playable": "creatives/hexorama/hexorama_play_v2.html"
+      "playable": "creatives/hexorama/hexorama_play_v2.html",
+      "placements": [
+        "rewarded"
+      ]
     },
     {
       "id": "hexoris_cross_promo_v1",
